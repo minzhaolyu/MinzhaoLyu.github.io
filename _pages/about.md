@@ -21,6 +21,10 @@ This website also contains a list of my publications, blogs, teaching, and profe
 <section class="about-updates">
   <h2>Updates</h2>
   <div class="about-update-item">
+    <time>Dec 2026</time>
+    <p>PhD student <strong>Yifan Wang</strong> has officially been awarded his PhD degree. Congratulations, Dr. Wang!</p>
+  </div>
+  <div class="about-update-item">
     <time>Nov 2026</time>
     <p>Joined the TPC for <a href="https://conferences.sigcomm.org/imc/2027/"><strong>ACM IMC 2027</strong></a>.</p>
   </div>

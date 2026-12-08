@@ -665,6 +665,17 @@
   text-underline-offset: 0.14em;
 }
 
+.supervision-card--phd-graduate {
+  --supervision-accent: #24613f;
+  --supervision-accent-soft: #eaf4ed;
+  --supervision-accent-contrast: #17462d;
+
+  h3,
+  h3 a {
+    color: var(--supervision-accent-contrast);
+  }
+}
+
 @include breakpoint(max-width $small) {
   .supervision-card {
     padding: 0.75rem;

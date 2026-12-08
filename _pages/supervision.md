@@ -69,12 +69,12 @@ author_profile: true
     </ul>
   </article>
 
-  <article class="supervision-card">
+  <article class="supervision-card supervision-card--phd-graduate">
     <div class="supervision-card__header">
-      <h3><a href="https://wangyi.fan/">Yifan Wang</a></h3>
+      <h3><a href="https://wangyi.fan/">Dr. Yifan Wang</a></h3>
       <div class="supervision-meta">
-        <span>PhD student</span>
-        <span>Dec 2022 - present</span>
+        <span>PhD graduate</span>
+        <span>Dec 2022 - Dec 2026</span>
       </div>
     </div>
     <p class="supervision-topic">AI-based Network Traffic Analysis for Multimedia User Experience</p>
