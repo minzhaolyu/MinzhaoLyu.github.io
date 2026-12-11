@@ -33,7 +33,7 @@ author_profile: true
     </div>
     <p class="supervision-topic">Network Behavioural Modelling and Analysis of Internet-of-Things</p>
     <ul class="supervision-detail-list">
-      <li><strong>Supervised with:</strong> A/Prof. Hassan Habibi Gharakheili</li>
+      <li><strong>Co-supervised with:</strong> A/Prof. Hassan Habibi Gharakheili</li>
       <li><strong>Scholarship support:</strong> UNSW Tuition Fee Scholarship (TFS) with stipend</li>
     </ul>
   </article>
