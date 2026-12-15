@@ -23,11 +23,11 @@ author_profile: true
     </ul>
   </article>
 
-  <article class="supervision-card supervision-card--hdr">
+  <article class="supervision-card">
     <div class="supervision-card__header">
       <h3>Shuai Zhang</h3>
       <div class="supervision-meta">
-        <span>HDR student</span>
+        <span>PhD student</span>
         <span>Jun 2025 - present</span>
       </div>
     </div>
