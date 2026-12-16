@@ -10,7 +10,7 @@ author_profile: true
     <h2>Video Conferencing</h2>
     <div class="dataset-actions">
       <a class="dataset-link" href="https://unsw-my.sharepoint.com/:f:/g/personal/z5025089_ad_unsw_edu_au/IgANOqvZIGHzSaaW-nw1WdvKAZ4rqixOOdhTuyocLFdLOWA?e=r69Yda"><i class="fas fa-database" aria-hidden="true"></i> Dataset folder</a>
-      <span class="dataset-link" aria-disabled="true"><i class="fas fa-file-code" aria-hidden="true"></i> Sample preprocessing script</span>
+      <a class="dataset-link" href="https://github.com/captanlevi/SIGMETRICS27-VideoConferencingQoE"><i class="fas fa-file-code" aria-hidden="true"></i> Sample preprocessing script</a>
     </div>
     <h3>Citing us</h3>
     <div class="dataset-citations">
